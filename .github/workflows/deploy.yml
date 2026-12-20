@@ -28,8 +28,6 @@ jobs:
       - run: npm run build -w web
         env:
           VITE_BASE: /TravisTest/
-      # Home Checkup is a static app with no build step; serve it at /home-checkup/
-      - run: cp -r home-checkup web/dist/home-checkup
       - uses: actions/configure-pages@v5
         with:
           enablement: enabled
